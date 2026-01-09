@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-comic: 'Comic Neue', 'Poppins', system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-comic);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 10px rgba(255, 159, 252, 0.8),
+                 0 0 20px rgba(82, 39, 255, 0.6),
+                 0 0 30px rgba(177, 158, 239, 0.4);
+  }
+  
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(82, 39, 255, 0.5),
+                0 0 40px rgba(82, 39, 255, 0.3),
+                0 0 60px rgba(82, 39, 255, 0.2);
+  }
+  
+  .glow-pink {
+    box-shadow: 0 0 20px rgba(255, 159, 252, 0.5),
+                0 0 40px rgba(255, 159, 252, 0.3);
+  }
+}
+
